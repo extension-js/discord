@@ -23,7 +23,8 @@
       "https://blog.mozilla.org/addons/?p=9309",
       "https://blog.mozilla.org/addons/?p=9312",
       "https://blog.mozilla.org/addons/?p=9315",
-      "https://blog.mozilla.org/addons/?p=9318"
+      "https://blog.mozilla.org/addons/?p=9318",
+      "https://blog.mozilla.org/addons/?p=9322"
     ]
   },
   "edge-blog": {
@@ -44,7 +45,8 @@
       "https://blogs.windows.com/msedgedev/?p=26308",
       "https://blogs.windows.com/msedgedev/?p=26322",
       "https://blogs.windows.com/msedgedev/?p=26330",
-      "https://blogs.windows.com/msedgedev/?p=26335"
+      "https://blogs.windows.com/msedgedev/?p=26335",
+      "https://blogs.windows.com/msedgedev/?p=26351"
     ]
   },
   "webkit-blog": {
@@ -68,7 +70,8 @@
       "https://webkit.org/?p=18608",
       "https://webkit.org/?p=18621",
       "https://webkit.org/?p=18646",
-      "https://webkit.org/?p=18652"
+      "https://webkit.org/?p=18652",
+      "https://webkit.org/?p=18658"
     ]
   },
   "w3c-webextensions": {
@@ -120,7 +123,9 @@
       "tag:github.com,2008:Grit::Commit/be3b79cb38534e8ae95c52cbde583d6410c64a59",
       "tag:github.com,2008:Grit::Commit/8839e9f9faa43d0aa774dbb5bbd33202c7ff485b",
       "tag:github.com,2008:Grit::Commit/31a83ab1d3a211120d35d28a80668013c80f7780",
-      "tag:github.com,2008:Grit::Commit/f75efb353eb159cf784c8c46646823325ad784a6"
+      "tag:github.com,2008:Grit::Commit/f75efb353eb159cf784c8c46646823325ad784a6",
+      "tag:github.com,2008:Grit::Commit/9aeacb2ec9d0a396c0c5f028ecc3dc6f73529f5e",
+      "tag:github.com,2008:Grit::Commit/7891b415fa93c7a0f3c8c2903565c9208bf98c17"
     ]
   },
   "chrome-releases": {
