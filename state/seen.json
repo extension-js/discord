@@ -10,7 +10,17 @@
       "https://developer.chrome.com/blog/new-in-chrome-154?hl=en",
       "https://developer.chrome.com/blog/new-in-devtools-october-2026?hl=en",
       "https://developer.chrome.com/blog/split-view-api-extensions?hl=en",
-      "https://developer.chrome.com/blog/chrome-155-beta?hl=en"
+      "https://developer.chrome.com/blog/chrome-155-beta?hl=en",
+      "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+      "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+      "https://developer.chrome.com/blog/devtools-agents-context-comments?hl=en",
+      "https://developer.chrome.com/blog/css-wrapped-2026?hl=en",
+      "https://developer.chrome.com/blog/ai-shopify-webmcp-origin-trial?hl=en",
+      "https://developer.chrome.com/blog/skills-in-gemini-in-chrome?hl=en",
+      "https://developer.chrome.com/blog/modern-web-guidance-recap?hl=en",
+      "https://developer.chrome.com/blog/new-in-devtools-december-2026?hl=en",
+      "https://developer.chrome.com/blog/cross-browser-by-default?hl=en",
+      "https://developer.chrome.com/blog/mwg-technical-deep-dive?hl=en"
     ]
   },
   "mozilla-addons": {
@@ -46,7 +56,8 @@
       "https://blogs.windows.com/msedgedev/?p=26322",
       "https://blogs.windows.com/msedgedev/?p=26330",
       "https://blogs.windows.com/msedgedev/?p=26335",
-      "https://blogs.windows.com/msedgedev/?p=26351"
+      "https://blogs.windows.com/msedgedev/?p=26351",
+      "https://blogs.windows.com/msedgedev/?p=26361"
     ]
   },
   "webkit-blog": {
@@ -71,7 +82,8 @@
       "https://webkit.org/?p=18621",
       "https://webkit.org/?p=18646",
       "https://webkit.org/?p=18652",
-      "https://webkit.org/?p=18658"
+      "https://webkit.org/?p=18658",
+      "https://webkit.org/?p=18661"
     ]
   },
   "w3c-webextensions": {
