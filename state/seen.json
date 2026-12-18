@@ -89,7 +89,8 @@
       "https://webkit.org/?p=18658",
       "https://webkit.org/?p=18661",
       "https://webkit.org/?p=18684",
-      "https://webkit.org/?p=18688"
+      "https://webkit.org/?p=18688",
+      "https://webkit.org/?p=18691"
     ]
   },
   "w3c-webextensions": {
@@ -143,7 +144,9 @@
       "tag:github.com,2008:Grit::Commit/31a83ab1d3a211120d35d28a80668013c80f7780",
       "tag:github.com,2008:Grit::Commit/f75efb353eb159cf784c8c46646823325ad784a6",
       "tag:github.com,2008:Grit::Commit/9aeacb2ec9d0a396c0c5f028ecc3dc6f73529f5e",
-      "tag:github.com,2008:Grit::Commit/7891b415fa93c7a0f3c8c2903565c9208bf98c17"
+      "tag:github.com,2008:Grit::Commit/7891b415fa93c7a0f3c8c2903565c9208bf98c17",
+      "tag:github.com,2008:Grit::Commit/85c53c649556e9e95ef0549a38944e4301aee87c",
+      "tag:github.com,2008:Grit::Commit/48ff945453d2808f2154082d9c0e59ba6b0e2d67"
     ]
   },
   "chrome-releases": {
@@ -296,7 +299,9 @@
       "tag:blogger.com,1999:blog-8982037438137564684.post-2163647071603084532",
       "tag:blogger.com,1999:blog-8982037438137564684.post-1799192272816335091",
       "tag:blogger.com,1999:blog-8982037438137564684.post-353400856022139884",
-      "tag:blogger.com,1999:blog-8982037438137564684.post-6939434661094546185"
+      "tag:blogger.com,1999:blog-8982037438137564684.post-6939434661094546185",
+      "tag:blogger.com,1999:blog-8982037438137564684.post-1681908346769730086",
+      "tag:blogger.com,1999:blog-8982037438137564684.post-9218180636501086502"
     ]
   }
 }
